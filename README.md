@@ -12,6 +12,10 @@ This is **not** DOCKS (the separate wearable attachment concept), nor a file-tra
 
 Explore a seeded information hub, save an item to My Drops, and try Hub Studio. Demo content is fictional. Locally created hubs and saved items remain in this browser only.
 
+## Developer overview
+
+Interested in exploring DOCK as a technical collaborator? Start with the [Developer Overview](docs/DEVELOPER_OVERVIEW.md) for the product vision, current proof of concept, architecture, limitations, roadmap and collaboration opportunities.
+
 ## What works in this MVP
 - Mobile-first Information Hubs for a fictional trade show, museum and property.
 - Deep-linkable hub URLs suitable for turning into QR codes.
